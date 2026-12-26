@@ -231,7 +231,7 @@ export function createConfigRoutes(deps: ConfigRoutesDeps) {
         configStore.loadAutoFollowupScoreThreshold(),
         configStore.loadAutoResolveMergeConflicts(),
         configStore.loadModelReasoningLevel(),
-        configStore.loadPrReviewModel(),
+        configStore.loadPrReviewModel({ includeUnavailable: true }),
         configStore.loadUltrafixRatingGoal(),
         configStore.loadUltrafixMaxCycles(),
         configStore.loadUltrafixPauseSeconds(),
